@@ -1,0 +1,13 @@
+Crosscut V1.0 - developed by James Blyth using Claude.
+
+Third-party components bundled in index.html:
+- three.js, with its FBXLoader and fflate (3D view, FBX reading) - MIT License (https://github.com/mrdoob/three.js)
+- geotiff.js (GeoTIFF aerials and DEMs) - MIT License (https://github.com/geotiffjs/geotiff.js)
+  with pako - MIT and Zlib licences (https://github.com/nodeca/pako) and LERC - Apache License 2.0 (https://github.com/Esri/lerc)
+- The NWD reader is ported from NwcIO - MIT License, Copyright (c) 2026 mahach666 (https://github.com/IOExtend/NwcIO).
+  Crosscut is not Autodesk software.
+- LibreDWG / libredwg-web (DWG reading) - GNU General Public License v3 (https://www.gnu.org/licenses/gpl-3.0.html)
+  Source: https://github.com/mlightcad/libredwg-web and https://www.gnu.org/software/libredwg/
+
+The full licence texts of the bundled parts are kept at the end of index.html.
+The ISO 3098 lettering B on the sheets is drawn from the ISO3098B shape font the PBG drawings use.
