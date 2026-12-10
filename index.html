@@ -538,10 +538,10 @@
   #ccGate { position:fixed; inset:0; z-index:2147483647; background:#000; display:flex; align-items:center; justify-content:center; font-family:Arial, Helvetica, sans-serif; }
   #ccGate.gone { display:none; }
   #ccGateF *, #ccGateF { box-sizing:border-box; }
-  #ccGateF { display:grid; gap:10px; width:260px; padding:26px 24px 20px; background:#141414; border:1px solid #2c2c2c; border-radius:10px; color:#eee; }
+  #ccGateF { display:grid; grid-template-columns:minmax(0, 1fr); gap:10px; width:280px; padding:26px 24px 20px; background:#141414; border:1px solid #2c2c2c; border-radius:10px; color:#eee; }
   #ccGateT { font-size:18px; font-weight:700; letter-spacing:.08em; text-align:center; margin-bottom:4px; }
   #ccGateF label { font-size:12px; color:#aaa; }
-  #ccGateP { font-size:18px; padding:9px 10px; border-radius:6px; border:1px solid #444; background:#0b0b0b; color:#fff; letter-spacing:.3em; text-align:center; outline:none; }
+  #ccGateP { width:100%; min-width:0; font-size:18px; padding:9px 10px; border-radius:6px; border:1px solid #444; background:#0b0b0b; color:#fff; letter-spacing:.3em; text-align:center; outline:none; }
   #ccGateP:focus { border-color:#c9763f; box-shadow:0 0 0 2px rgba(201,118,63,.35); }
   #ccGateF button { font-size:14px; font-weight:700; padding:9px; border:0; border-radius:6px; background:#c9763f; color:#fff; cursor:pointer; }
   #ccGateE { min-height:16px; font-size:12px; color:#ff6b5b; text-align:center; }
