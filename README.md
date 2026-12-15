@@ -1,6 +1,6 @@
 # Crosscut
 
-Crosscut cuts sections through Navisworks models (NWD, NWC or FBX) and DWG or DXF surfaces (3D faces, ACIS solids, or a DEM for the existing ground), and draws the A1 earthworks layout plan and section sheets in the PBG style, exported as PDF or DXF. It works in the Simberi Auxiliary Plant Datum, moving files in the Tabar Island Grid (TIG) across as they are opened.
+Crosscut cuts sections through Navisworks models (NWD, NWC or FBX) and DWG or DXF surfaces (3D faces, ACIS solids, Civil 3D surfaces read straight from the DWG, or a DEM for the existing ground), and draws the A1 earthworks layout plan and section sheets in the PBG style, exported as PDF, DXF or DWG. It works in the Simberi Auxiliary Plant Datum, moving files in the Tabar Island Grid (TIG) across as they are opened.
 
 Open it at **https://jamesblyth85-dev.github.io/crosscut/**
 

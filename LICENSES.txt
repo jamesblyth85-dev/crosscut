@@ -8,6 +8,8 @@ Third-party components bundled in index.html:
   Crosscut is not Autodesk software.
 - LibreDWG / libredwg-web (DWG reading) - GNU General Public License v3 (https://www.gnu.org/licenses/gpl-3.0.html)
   Source: https://github.com/mlightcad/libredwg-web and https://www.gnu.org/software/libredwg/
+- acadrust (DWG writing, Civil 3D surface reading), as WebAssembly - Mozilla Public License 2.0 (https://mozilla.org/MPL/2.0/)
+  Source: https://github.com/hakanaktt/acadrust (commit 48df4368); the wrapper built round it is in the dwg-writer skill.
 
 The full licence texts of the bundled parts are kept at the end of index.html.
 The ISO 3098 lettering B on the sheets is drawn from the ISO3098B shape font the PBG drawings use.
